@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="person">
+    <name>lmth</name>
+  </maintainer>
+  <longdescription>
+    brightnessctl allows reading and controlling device brightness (backlight
+    and LEDs) on Linux. It supports udev rules for unprivileged access and
+    optionally uses systemd-logind.
+  </longdescription>
+  <use>
+    <flag name="systemd">Use systemd-logind instead of udev rules for
+      unprivileged access (skips suid/udev approach)</flag>
+  </use>
+</pkgmetadata>
